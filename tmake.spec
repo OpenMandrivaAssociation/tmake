@@ -1,10 +1,10 @@
 Summary:	Easy-to-use tool for creating and maintaining portable makefiles
 Name:		tmake
 Version:	2.12
-Release:	8
+Release:	9
 Group:		Development/Other
 License:	Distributable (see LICENSE file)
-URL:		https://tmake.sourceforge.net
+URL:		https://tmake.sourceforge.net/
 Source0:	http://heanet.dl.sourceforge.net/sourceforge/tmake/%name-%version.tar.bz2
 Source1:	%{name}.rpmlintrc
 Requires:	perl
